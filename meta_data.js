@@ -1,10 +1,10 @@
 window.META_MARKETING_DATA = {
-    "updated_at": "2026-12-06T19:36:11+00:00",
+    "updated_at": "2026-12-07T01:32:25+00:00",
     "data": [
         {
             "campaign_name": "[TRÁFEGO - FESTIVAL IGUASSU INOVA - ITAIPU PARQUETEC - DIGIMAX\/2026] - FACEBOOK E INSTAGRAM",
             "date_start": "2026-08-01",
-            "date_stop": "2026-12-06",
+            "date_stop": "2026-12-07",
             "spend": 19422.1,
             "impressions": 4237439,
             "clicks": 140387,
@@ -22,10 +22,10 @@ window.META_MARKETING_DATA = {
         {
             "campaign_name": "[RECONHECIMENTO - ITAIPU PARQUETEC - ATRAÇÕES MERCADO BARRAGEIRO - FOZ DO IGUAÇU - DIGIMAX\/2026] - FACEBOOK E INSTAGRAM",
             "date_start": "2026-08-01",
-            "date_stop": "2026-12-06",
+            "date_stop": "2026-12-07",
             "spend": 6353.2,
-            "impressions": 3562253,
-            "clicks": 10373,
+            "impressions": 3562276,
+            "clicks": 10374,
             "link_clicks": 2550,
             "ctr": 0.29,
             "cpc": 0.61,
@@ -40,9 +40,9 @@ window.META_MARKETING_DATA = {
         {
             "campaign_name": "[ALCANCE - ITAIPU PARQUETEC - MERCADO BARRAGEIRO - FOZ DO IGUAÇU - DIGIMAX\/2026] -  FACEBOOK E INSTAGRAM",
             "date_start": "2026-08-01",
-            "date_stop": "2026-12-06",
+            "date_stop": "2026-12-07",
             "spend": 6203.29,
-            "impressions": 3261837,
+            "impressions": 3261847,
             "clicks": 6508,
             "link_clicks": 2764,
             "ctr": 0.2,
@@ -58,7 +58,7 @@ window.META_MARKETING_DATA = {
         {
             "campaign_name": "[TRÁFEGO - ITAIPU PARQUETEC - SANESUL INNOVA - DIGIMAX\/2026] - INSTAGRAM",
             "date_start": "2026-08-01",
-            "date_stop": "2026-12-06",
+            "date_stop": "2026-12-07",
             "spend": 5793.83,
             "impressions": 1049469,
             "clicks": 28293,
@@ -76,7 +76,7 @@ window.META_MARKETING_DATA = {
         {
             "campaign_name": "[CONVERSAO - FESTIVAL IGUASSU INOVA REESTRUTURADA V3 - MULTIRREGIOES - DIGIMAX\/2026] META ADS",
             "date_start": "2026-08-01",
-            "date_stop": "2026-12-06",
+            "date_stop": "2026-12-07",
             "spend": 5038.84,
             "impressions": 357117,
             "clicks": 5894,
@@ -94,9 +94,9 @@ window.META_MARKETING_DATA = {
         {
             "campaign_name": "[ALCANCE - ITAIPU PARQUETEC - MERCADO BARRAGEIRO - REGIÃO IMEDIATA E AMPLIADA -  DIGIMAX\/2026] - FACEBOOK E INSTAGRAM",
             "date_start": "2026-08-01",
-            "date_stop": "2026-12-06",
-            "spend": 3811.4,
-            "impressions": 2538406,
+            "date_stop": "2026-12-07",
+            "spend": 3811.41,
+            "impressions": 2538411,
             "clicks": 4643,
             "link_clicks": 1878,
             "ctr": 0.18,
@@ -112,7 +112,7 @@ window.META_MARKETING_DATA = {
         {
             "campaign_name": "12\/11 [CONVERSAO - FESTIVAL IGUASSU INOVA REESTRUTURADA V3 - MULTIRREGIOES - DIGIMAX\/2026] META ADS",
             "date_start": "2026-08-01",
-            "date_stop": "2026-12-06",
+            "date_stop": "2026-12-07",
             "spend": 3185.07,
             "impressions": 180919,
             "clicks": 2352,
@@ -130,7 +130,7 @@ window.META_MARKETING_DATA = {
         {
             "campaign_name": "[ALCANCE - FESTIVAL IGUASSU INOVA REESTRUTURADA V3 - MULTIRREGIOES - DIGIMAX\/2026] META ADS",
             "date_start": "2026-08-01",
-            "date_stop": "2026-12-06",
+            "date_stop": "2026-12-07",
             "spend": 607,
             "impressions": 187196,
             "clicks": 452,
@@ -148,7 +148,7 @@ window.META_MARKETING_DATA = {
         {
             "campaign_name": "[TRÁFEGO - CEI MARECHAL - INOVA MARECHAL CHALLENGE - DIGIMAX\/2026] - FACEBOOK E INSTAGRAM",
             "date_start": "2026-08-01",
-            "date_stop": "2026-12-06",
+            "date_stop": "2026-12-07",
             "spend": 296.4,
             "impressions": 101732,
             "clicks": 1600,
