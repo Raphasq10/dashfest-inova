@@ -1,5 +1,5 @@
 window.META_MARKETING_DATA = {
-    "updated_at": "2026-12-11T03:59:19+00:00",
+    "updated_at": "2026-12-11T20:29:44+00:00",
     "data": [
         {
             "campaign_name": "[TRÁFEGO - FESTIVAL IGUASSU INOVA - ITAIPU PARQUETEC - DIGIMAX\/2026] - FACEBOOK E INSTAGRAM",
